@@ -1,0 +1,111 @@
+# The AI Value Stream Template
+
+From *The AI Value Stream Handbook*, Appendix A.
+
+Copy these pages for each workflow. Have the process owner and the IT leader work through them together in order, one step at a time. Chapter 3 shows them filled in for FQ, and each case in Chapters 4 to 15 is the same page for a different workflow.
+
+## Step 1: Scope the Stream
+
+| Field | Your answer |
+|---|---|
+| The item the map follows (the customer's problem, the request, the order, not a chat or a ticket) | |
+| Start event, as a system records it | |
+| End event, as a system records it | |
+| Group of cases the fix is for, and its monthly volume | |
+| Process owner (sets the rules) | |
+| IT leader (in charge of the systems, data, and controls) | |
+| Owner of each policy or outside rule on the map | |
+
+## Step 2: Map the Current State
+
+| # | Step | Who | PT | Wait before step | LT | %C&A |
+|---|---|---|---|---|---|---|
+| 1 | | | | | | |
+| 2 | | | | | | |
+| 3 | | | | | | |
+| 4 | | | | | | |
+| 5 | | | | | | |
+| | **Total** | | | | | |
+
+| Measure | Value |
+|---|---|
+| LT (sum of the steps' LT, checked against the clock) | |
+| PT (sum of the steps' PT) | |
+| Activity ratio (PT ÷ LT) | |
+| Rolled %C&A (the product of the %C&A of the steps every clean case passes through) | |
+| Median, mean, and 90th percentile LT for the group | |
+
+## Step 3: Rank the Waits
+
+| Rank | Wait | Hours or days | Share of LT | Kind (queue, handoff, approval, rework loop, missing information) | Cause, in one sentence | Rule that sets it, and its owner | System that runs it, and its owner |
+|---|---|---|---|---|---|---|---|
+| 1 | | | | | | | |
+| 2 | | | | | | | |
+| 3 | | | | | | | |
+| 4 | | | | | | | |
+
+## Step 4: Choose the Fix for Each Wait
+
+Run the three checks on each wait, in order, then pick the lowest rung of the ladder that removes it.
+
+| Check | Question | If yes | If no |
+|---|---|---|---|
+| 1 | Does a law, an outside rule, or a risk policy set this wait, or does it come from physical work or an outside party you can't shorten? | Keep the step and mark it with a rule flag. Work on what's around it, such as when the case arrives and what's missing from it. Write the wait's cost in hours for the rule's owner. | Go to check 2. |
+| 2 | Does removing a step, changing a rule or a handoff, or a plain rule or integration remove the wait? | Use the lowest rung that removes it (rungs 1 to 3). If a system already records the fact someone waits for, use a lookup. | Go to check 3. |
+| 3 | Does the wait come from messy input that someone has to read and judge (free text, documents, photos, recorded calls)? | AI is a candidate (rungs 4 and 5). It still has to pass steps 5 and 7. | Look again at checks 1 and 2, or leave the wait and record why. |
+
+| Rung | Fix | What it changes |
+|---|---|---|
+| 1 | Remove the step | A step, and the wait in front of it, goes away |
+| 2 | Change the rule or the handoff | Who can decide what, or where a case goes and what goes with it |
+| 3 | Automate with a plain rule or integration | A system does the step from facts another system already holds |
+| 4 | AI assists a person | A model reads messy input and prepares the work, and a person decides |
+| 5 | AI acts, with a person checking | A model decides within limits, and a person samples its decisions |
+
+| Wait | Check 1 | Check 2 | Check 3 | Fix | Rung | Hours it should remove |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+| | | | | | | |
+| | | | | | | |
+| | | | | | | |
+
+## Step 5: Set the Guardrails
+
+| Change | Owner | What it must never do | How someone finds its mistakes | Where its rework goes on the map | Stop rule |
+|---|---|---|---|---|---|
+| | | | | | |
+| | | | | | |
+| | | | | | |
+
+For an AI step, also record the data it can see and who approved that access. Record the weekly sample size and who reads it, and what runs in its place when the stop rule applies.
+
+## Step 6: Draw the Future State and Set Targets
+
+| # | Step (path: ____, share ___%) | Who | PT | Wait before step | LT | %C&A |
+|---|---|---|---|---|---|---|
+| 1 | | | | | | |
+| 2 | | | | | | |
+| 3 | | | | | | |
+| | **Total** | | | | | |
+
+| Path | Share | LT target | LT target with the AI step's mistakes counted | Activity ratio | Rolled %C&A |
+|---|---|---|---|---|---|
+| | | | | | |
+| | | | | | |
+| **Weighted** | **100%** | | | | |
+
+## Step 7: Pilot and Measure
+
+| Field | Your answer |
+|---|---|
+| Baseline: weeks, cases, median, mean, and 90th percentile LT, and the repeat or rework rate | |
+| Comparison group, and how you split the cases | |
+| Stage 1: rules, removed steps, and integrations, with dates | |
+| Stage 2: the AI step added, with dates | |
+| Definition of an AI mistake, who marks it, and the weekly sample | |
+| Targets: median LT, repeat or rework rate, %C&A at the AI step | |
+| Keep rule | |
+| Roll-back rule (back to stage 1) | |
+| The price of an hour: work, cash, revenue, and capacity | |
+| Map owner, monthly check, and the changes that trigger a re-map | |
+
