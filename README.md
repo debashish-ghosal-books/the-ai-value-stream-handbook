@@ -2,6 +2,8 @@
 
 *A Guide for IT Leaders and Process Owners to Map Workflows, Find Where Work Waits, and Apply AI*
 
+<img src="cover.jpg" alt="Cover of The AI Value Stream Handbook" width="200" align="right">
+
 Companion repository for the book by Debashish Ghosal. This repository is for the files a reader can put to work: the blank AI Value Stream Template from the book's Appendix A and the mapping kit from Appendix B. The chapters aren't here.
 
 ## About the Book
@@ -9,6 +11,8 @@ Companion repository for the book by Debashish Ghosal. This repository is for th
 Coming December 2026.
 
 The book's premise: map each business workflow as a value stream, find where the work waits, and use one template to decide where and how AI improves it. It is written for IT engineering leaders and process owners, who share the map as one document. It works through twelve cases, from an access request to a job application, then shows how to pilot a change and measure it across the whole workflow.
+
+<br clear="right">
 
 ## What's in This Repository
 
