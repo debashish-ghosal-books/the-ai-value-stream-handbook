@@ -4,7 +4,7 @@
 
 <img src="cover.jpg" alt="Cover of The AI Value Stream Handbook" width="200" align="right">
 
-Companion repository for the book by Debashish Ghosal. This repository is for the files a reader can put to work: the blank AI Value Stream Template from the book's Appendix A and the mapping kit from Appendix B. The chapters aren't here.
+Companion repository for the book by Debashish Ghosal. This repository is for the files a reader can put to work: the blank AI Value Stream Template from the book's Appendix A, the mapping kit from Appendix B, and the pilot plan from Appendix D. The chapters aren't here.
 
 ## About the Book
 
@@ -18,7 +18,7 @@ The book's premise: map each business workflow as a value stream, find where the
 
 | Folder | What it holds | From the book |
 |---|---|---|
-| [`templates/`](templates/) | The AI Value Stream Template, with the three checks, the fix ladder, and the guardrail and pilot fields, and the mapping kit, with the map symbols, a guide to where each kind of workflow keeps its timestamps, the timestamp worksheet, and the walk-through questions | Appendices A and B |
+| [`templates/`](templates/) | The AI Value Stream Template, with the three checks, the fix ladder, and the guardrail and pilot fields, and the mapping kit, with the map symbols, a guide to where each kind of workflow keeps its timestamps, the timestamp worksheet, and the walk-through questions, and the pilot plan, with the owners, the rules-only comparison, and the read-out tests | Appendices A, B, and D |
 
 ## About the Author
 
@@ -29,8 +29,6 @@ Debashish Ghosal is an engineering executive and technical author with more than
 [Amazon author page](https://www.amazon.com/author/debashish.ghosal) · [LinkedIn](https://www.linkedin.com/in/deghosal)
 
 <br clear="right">
-
-[Amazon author page](https://www.amazon.com/author/debashish.ghosal) · [LinkedIn](https://www.linkedin.com/in/deghosal)
 
 ## Other Books by the Author
 

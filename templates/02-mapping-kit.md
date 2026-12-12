@@ -2,6 +2,8 @@
 
 From *The AI Value Stream Handbook*, Appendix B.
 
+The symbols, the timestamp worksheet, and the walk-through questions on these pages appear in Chapter 2, which uses them on FQ's billing case.
+
 ## Symbols for a Service Workflow Map
 
 | Symbol | What it shows | What to write on it |
@@ -21,13 +23,13 @@ FQ's maps in Chapters 2 and 3 use lanes, because P.'s case passes between P., th
 
 | Kind of workflow | Start event | End event | Source of the timestamps |
 |---|---|---|---|
-| Customer contact (billing, support) | First message or call about the problem | Problem fixed and the customer told | Chat and call logs, the case system, the billing system |
+| Customer contact (billing, support) | First message or call about the problem | Problem fixed, and the customer told | Chat and call logs, the case system, the billing system |
 | IT request or access | Form submitted | Access or service works | Ticketing system, identity provider, provisioning logs |
 | Incident | First report | Service restored and confirmed | Ticketing system, monitoring alerts, change records |
 | Maintenance | First warning or failure | Machine back in production | Sensor alerts, work orders, parts orders, production logs |
 | Dispute or claim | Customer's first report | Final decision or claim paid | Case system, payment system, and network or carrier records |
 | Return | Return started | Refund issued | Order system, carrier scans, warehouse system, payment system |
-| Authorization or permit | Order or application submitted | Approval in hand, or work allowed to start | Practice or permit system, payer or inspector portal, scheduling |
+| Authorization or permit | Order or application submitted | Approval in hand, or work allowed to start | Practice or permit system, payer portal or inspector portal, scheduling |
 | Invoice | Invoice received | Payment sent | Inbox, AP system, receiving system, payment runs |
 | Contract | Request to buy | Contract signed | Request system, contract system, email with the vendor |
 | Loan | Application received | Loan funded or declined | Loan origination system, document portal, credit files |
@@ -37,6 +39,8 @@ FQ's maps in Chapters 2 and 3 use lanes, because P.'s case passes between P., th
 
 Pull a month of records for the group, join every contact or record about one problem into one case, and check about 20 joined cases by hand. Join two records when they share an account or a reference number and concern the same problem. Each record must also come within a set window of the one before, and FQ used 7 days.
 
+A chat log might record the customer by email address and a case system by account number. Join the two through a record that stores both keys, such as the customer file, then match on that key and the time window. Count the records the join leaves out, and read a sample of them by hand before you trust the month's LT. Without that check, a case with a missing record shows a shorter LT than it had.
+
 | Case | Event | System | Timestamp (calendar time) | Step it starts or ends | Notes |
 |---|---|---|---|---|---|
 | | | | | | |
@@ -44,7 +48,7 @@ Pull a month of records for the group, join every contact or record about one pr
 | | | | | | |
 | | | | | | |
 
-Use calendar time on every row, nights and weekends included, and convert any business-hours figure before it goes on the map. Check that the steps' LTs add up to the time from the start event to the end event, because a gap means a step or a wait is missing.
+Every row uses calendar time, which counts nights and weekends. Convert any business-hours figure before it goes on the map. Check that the LT of every step, added together, equals the time from the start event to the end event, because a gap means a step or a wait is missing.
 
 ## Questions for the Walk-Through
 
@@ -53,10 +57,41 @@ Walk one recent case near the median through every team it touched, with the peo
 - What did you do with this case, and how long did it take?
 - What were you waiting for before you could start, and how did you learn that the work was ready?
 - What arrived with the case, and what did you have to look up, correct, or ask for?
-- Out of 10 cases such as this one, how many can you use as they arrive?
+- Out of 10 cases such as this one, what share can you use as they arrive?
 - Where does the case go next, and what do you send with it?
 - Which rule decides what you can do with it, and who can change that rule?
 - What does your report or dashboard count, and does it count this case as done?
+- How often does a case such as this one come back, and why?
+- What does your system record when you start and finish, and what does it miss?
 
-Write each answer on the map where it belongs. The answers to the fourth question are the %C&A values of the step before each person, so write each one on that earlier step. The answers to the sixth tell you whose agreement each fix will need.
+Write each answer on the map where it belongs. The answers to the fourth question are the %C&A values of the step before each person, so write each one on that earlier step. The sixth question shows whose agreement each fix will need, and the last two show where rework starts and the timestamps to check by hand.
 
+## Practice with the Laptop Request
+
+This practice map uses the laptop request from the primer, so you can check your answers with its table. The worksheet that follows lists the timestamps for one request, taken from the three systems it passed through. Put each event on a step and complete a data box for each step before you read the answers.
+
+| Case | Event | System | Timestamp (calendar time) | Step it starts or ends | Notes |
+|---|---|---|---|---|---|
+| 1 | Request form opened | Service desk tool | Monday 14:00 | | Hiring manager |
+| 1 | Request submitted | Service desk tool | Monday 14:05 | | |
+| 1 | Request opened by the desk | Service desk tool | Tuesday 10:05 | | |
+| 1 | Order placed | Purchasing system | Tuesday 10:10 | | Has both the request number and the order number |
+| 1 | Delivered to the office | Supplier's tracking page | Thursday 10:10 | | Has the order number but not the request number |
+| 1 | Setup started | Service desk tool | Friday 08:10 | | IT technician |
+| 1 | Laptop handed over | Service desk tool | Friday 08:50 | | End event |
+
+A month of requests gives the counts for %C&A. The service desk sends back 1 request in 4 for a missing start date, and the supplier queries 1 order in 20. The technician finds 1 delivery in 50 damaged or incomplete. One new hire in 10 finds an account or an app missing on the first day.
+
+1. Which step does each event start or end, and what are each step's PT, wait, and LT? Check that together they come to the time from the first event to the last.
+2. What's the activity ratio?
+3. Which step gets each %C&A value, and what's the rolled %C&A?
+4. Which wait does the first check keep, and what do the team's own waits add up to?
+5. Does any wait pass the third check, and on which rung would you fix the 75 percent?
+
+### Answers
+
+1. Step 1, Request a laptop, takes 5 minutes of PT between 14:00 and 14:05 on Monday, with no wait before it. Step 2 waits 20 hours until the desk opens the request on Tuesday at 10:05, then takes 5 minutes. The supplier's 48 hours are step 3, all wait and no PT, and the purchasing record links that step to the request because it stores both numbers. Step 4 waits 22 hours from Thursday 10:10 to Friday 08:10 and takes 40 minutes, for a total LT of 90 hours 50 minutes, the same as the clock.
+2. The activity ratio is 50 minutes of PT over 90 hours 50 minutes of LT, about 0.9 percent.
+3. Each value goes on the step that produced the work. The manager's step gets 75 percent and the desk's step 95 percent, while the supplier's step gets 98 percent and the technician's 90 percent. No step on this map is rework, and a clean request goes through each one. The rolled %C&A comes to about 63 percent (0.75 × 0.95 × 0.98 × 0.90).
+4. The first check keeps the supplier's 48 hours, because an outside party does that work, and the wait gets a rule flag. The 20 hours before the service desk and the 22 hours before the technician are the team's own, 42 hours in all. The second check looks for a cheaper rung that removes them.
+5. No wait passes the third check, because the request is a form with fixed fields and nobody has to read messy input. The 75 percent comes from a missing start date. The first fix is on rung 2: make the start date a required field. The desk then stops sending requests back for it.
