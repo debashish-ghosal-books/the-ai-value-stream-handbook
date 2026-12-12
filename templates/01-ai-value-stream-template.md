@@ -2,7 +2,7 @@
 
 From *The AI Value Stream Handbook*, Appendix A.
 
-Copy these pages for each workflow. Have the process owner and the IT leader work through them together in order, one step at a time. Chapter 3 shows them filled in for FQ, and each case in Chapters 4 to 15 is the same page for a different workflow.
+Copy these pages for each workflow. Have the process owner and the IT leader work through them together in order, one step at a time. Chapter 3 shows them filled in for FQ, and each case in Chapters 4 to 14 is the same page for a different workflow.
 
 ## Step 1: Scope the Stream
 

@@ -2,7 +2,7 @@
 
 From *The AI Value Stream Handbook*, Appendix D.
 
-Complete this page with step 7 of Appendix A before any change goes live. Chapter 16 explains each line. Change a default before the pilot starts or not at all, and write down why.
+Complete this page with step 7 of Appendix A before any change goes live. Chapter 15 explains each line. Change a default before the pilot starts or not at all, and write down why.
 
 **1. Owners.** Give every rule, lookup, integration, and AI step an owner and a stop rule, and define each AI step's mistakes and where their rework goes on the map.
 

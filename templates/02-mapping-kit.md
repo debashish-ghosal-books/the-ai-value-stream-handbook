@@ -17,7 +17,7 @@ The symbols, the timestamp worksheet, and the walk-through questions on these pa
 | Rule flag | A wait set by a law, an outside rule, or a risk policy, or one that comes from physical work or an outside party you can't shorten | The rule in one line, and its owner |
 | Timeline ladder | Waits on the upper rungs and PT on the lower rungs, along the bottom of the map | Each wait and each PT, with LT, PT, activity ratio, and, where it applies, rolled %C&A at the right |
 
-FQ's maps in Chapters 2 and 3 use lanes, because P.'s case passes between P., the chat assistant, and two billing teams. The maps in Chapters 4 to 15 draw each path as one row of steps, wrapped onto a second row when it's long. They use the same data boxes but no lanes.
+FQ's maps in Chapters 2 and 3 use lanes, because P.'s case passes between P., the chat assistant, and two billing teams. The maps in Chapters 4 to 14 draw each path as one row of steps, wrapped onto a second row when it's long. They use the same data boxes but no lanes.
 
 ## Where to Find the Timestamps
 
