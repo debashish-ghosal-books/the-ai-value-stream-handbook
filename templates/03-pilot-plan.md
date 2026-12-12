@@ -18,6 +18,6 @@ Complete this page with step 7 of Appendix A before any change goes live. Chapte
 
 **7. Read-out.** Read a stage after 9 in 10 of its cases on each side have closed (default), and report the rest as open.
 
-**8. Decision.** Keep the AI step when its median is shorter than the rules' by more than the noise band, with its 90th percentile no worse. Keep it as well when its median is no worse than the rules' within the noise band and the report states a second measure, such as staff hours or cost, with its number. After fixing one pattern from the mistake log, run at least one more week (default). Otherwise, roll back to the rules.
+**8. Decision.** Keep the AI step when its median is shorter than the rules' by more than the noise band, with its 90th percentile no worse. It can also stay on a second measure such as staff hours or cost, when the report states that number. Its median must then be no worse than the rules', within the noise band. After fixing one pattern from the mistake log, run at least one more week (default). Otherwise, roll back to the rules.
 
 **9. Report.** Give each change a table row and one line: split, cases per side, open cases, decision. Add each AI step's monthly running cost. Someone outside the pilot should be able to rebuild every number from the case record.
