@@ -8,7 +8,7 @@ Companion repository for the book by Debashish Ghosal. This repository is for th
 
 ## About the Book
 
-Coming December 2026.
+Coming January 2027.
 
 The book's premise: map each business workflow as a value stream, find where the work waits, and use one template to decide where and how AI improves it. It is written for IT engineering leaders and process owners, who share the map as one document. It works through twelve cases, from a billing credit to a job application, then shows how to pilot a change and measure it across the whole workflow.
 
