@@ -105,12 +105,12 @@ Appendix D gives the test each answer has to pass.
 | Comparison group, and how you split the cases | |
 | Closed cases needed per side, and weeks per stage | |
 | Stage 1: rules, removed steps, and integrations, with dates | |
-| Stage 2: the AI step added, with dates | |
+| Stage 2: dates, and how you give the AI step to half the pilot side's cases while the other half stays on the rules alone | |
 | Shadow run of the AI step during stage 1: weeks, and the cases where it would have been wrong | |
 | Definition of an AI mistake, who marks it, and the weekly sample | |
 | Break-even mistake rate, the stop limit, and who switches the step off | |
 | Targets: median LT and repeat or rework rate, plus %C&A at the AI step | |
-| Keep rule: the AI step stays if its LT is shorter than in stage 1 with its mistakes counted. It also stays if the LT is no worse and the plan set a second measure, such as staff hours, and its number before the pilot. | |
+| Keep rule: the AI step stays if its cases finish sooner than the rules-alone cases in the same weeks, with its mistakes counted in their LT. It also stays if their LT is no worse and the plan set a second measure, such as staff hours, and its number before the pilot. | |
 | Roll-back rule (back to stage 1) | |
 | Read-out date: when 9 in 10 cases on each side have closed (plan it as the last intake day plus the LT that 9 in 10 baseline cases finished within) | |
 | The price of an hour: work, cash, revenue, and capacity | |
