@@ -48,14 +48,14 @@ A chat log might record the customer by email address and a case system by accou
 | | | | | | |
 | | | | | | |
 
-Every row uses calendar time, which counts nights and weekends. Convert any business-hours figure before it goes on the map. Check that the LT of every step, added together, equals the time from the start event to the end event, because a gap means a step or a wait is missing.
+Every row uses calendar time, which counts nights and weekends. Convert any business-hours figure before it goes on the map. Check that the LT of every step, added together, equals the time from the start event to the end event, because a gap means a step or a wait is missing. Beside each wait, note how much of it fell outside working hours. Those hours need cover or a system that works unattended, and the hours that pass while the team is at work need a rule, a better route, or less work arriving.
 
 ## Questions for the Walk-Through
 
 Walk one recent case near the median through every team it touched, with the people who did the work, at their screens. Ask each person the same questions, and time each step while they show you.
 
 - What did you do with this case, and how long did it take?
-- What were you waiting for before you could start, and how did you learn that the work was ready?
+- What were you waiting for before you could start, and did a batch, a schedule, or an outside party set that wait? How did you learn that the work was ready?
 - What arrived with the case, and what did you have to look up, correct, or ask for?
 - Out of 10 cases such as this one, what share can you use as they arrive?
 - Where does the case go next, and what do you send with it?
@@ -64,7 +64,7 @@ Walk one recent case near the median through every team it touched, with the peo
 - How often does a case such as this one come back, and why?
 - What does your system record when you start and finish, and what does it miss?
 
-Write each answer on the map where it belongs. The answers to the fourth question are the %C&A values of the step before each person, so write each one on that earlier step. The sixth question shows whose agreement each fix will need, and the last two show where rework starts and the timestamps to check by hand.
+Write each answer on the map where it belongs. The answers to the fourth question are the %C&A values of the step before each person, so write each one on that earlier step. Replace an answer with a count from the month of records where a system keeps one, because one walked case can't give a rate. The sixth question shows whose agreement each fix will need, and the last two show where rework starts and the timestamps to check by hand.
 
 ## Practice with the Laptop Request
 
