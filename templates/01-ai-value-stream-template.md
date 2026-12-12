@@ -37,7 +37,7 @@ Copy these pages for each workflow. Have the process owner and the IT leader wor
 
 ## Step 3: Rank the Waits
 
-| Rank | Wait | Hours or days | Share of LT | Kind (queue, handoff, approval, rework loop, missing information) | Cause, in one sentence | Rule that sets it, and its owner | System that runs it, and its owner |
+| Rank | Wait | Hours or days | Share of LT | Kind (queue, handoff, approval, rework loop, or missing information, and say if a batch, a schedule, or outside work sets it) | Cause, in one sentence | Rule that sets it, and its owner | System that runs it, and its owner |
 |---|---|---|---|---|---|---|---|
 | 1 | | | | | | | |
 | 2 | | | | | | | |
@@ -50,7 +50,7 @@ Run the three checks on each wait, in order, then pick the lowest rung of the la
 
 | Check | Question | If yes | If no |
 |---|---|---|---|
-| 1 | Does a law, an outside rule, or a risk policy set this wait, or does it come from physical work or an outside party you can't shorten? | Keep the step and mark it with a rule flag. Work on what's around it, such as when the case arrives and what's missing from it. Write the wait's cost in hours for the rule's owner. | Go to check 2. |
+| 1 | Does a law, an outside rule, or a risk policy set this wait, or does it come from physical work or an outside party you can't shorten? | Keep the step and mark it with a rule flag. Work on what's around it, such as when the case arrives and what's missing from it. Write the wait's cost in hours for the rule's owner. A law, an outside rule, or physical work won't move. For the company's own policy, send its owner that cost and list the review as an open question. | Go to check 2. |
 | 2 | Does a cheaper rung remove the wait (removing a step, changing a rule or a handoff, or a plain rule or integration)? | Use the lowest rung that removes it (rungs 1 to 3). If a system already records the fact someone waits for, use a lookup. | Go to check 3. |
 | 3 | Does the wait come from messy input that someone has to read and judge (free text, documents, photos, recorded calls)? | AI is a candidate (rungs 4 and 5). Write down the hours of LT the wait still holds after the rung 1 to 3 fixes, the most an AI step can remove. It still has to pass steps 5 and 7. | Look again at checks 1 and 2, or leave the wait and record why. |
 
@@ -110,7 +110,7 @@ Appendix D gives the test each answer has to pass.
 | Definition of an AI mistake, who marks it, and the weekly sample | |
 | Break-even mistake rate, the stop limit, and who switches the step off | |
 | Targets: median LT and repeat or rework rate, plus %C&A at the AI step | |
-| Keep rule (the AI step stays if its LT, with its mistakes counted, is shorter than in stage 1) | |
+| Keep rule (the AI step stays if its LT, with its mistakes counted, is shorter than in stage 1, or if the LT is no worse and the report gives a second measure, such as staff hours, with its number) | |
 | Roll-back rule (back to stage 1) | |
 | Read-out date: when 9 in 10 cases on each side have closed (plan it as the last intake day plus the LT that 9 in 10 baseline cases finished within) | |
 | The price of an hour: work, cash, revenue, and capacity | |
