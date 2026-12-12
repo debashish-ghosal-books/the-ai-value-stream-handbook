@@ -110,7 +110,7 @@ Appendix D gives the test each answer has to pass.
 | Definition of an AI mistake, who marks it, and the weekly sample | |
 | Break-even mistake rate, the stop limit, and who switches the step off | |
 | Targets: median LT and repeat or rework rate, plus %C&A at the AI step | |
-| Keep rule: the AI step stays if its LT is shorter than in stage 1 with its mistakes counted. It also stays if the LT is no worse and the report gives a second measure, such as staff hours, with its number. | |
+| Keep rule: the AI step stays if its LT is shorter than in stage 1 with its mistakes counted. It also stays if the LT is no worse and the plan set a second measure, such as staff hours, and its number before the pilot. | |
 | Roll-back rule (back to stage 1) | |
 | Read-out date: when 9 in 10 cases on each side have closed (plan it as the last intake day plus the LT that 9 in 10 baseline cases finished within) | |
 | The price of an hour: work, cash, revenue, and capacity | |
