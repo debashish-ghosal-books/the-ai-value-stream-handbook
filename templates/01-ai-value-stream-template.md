@@ -112,6 +112,6 @@ Appendix D gives the test each answer has to pass.
 | Targets: median LT and repeat or rework rate, plus %C&A at the AI step | |
 | Keep rule: the AI step stays if its cases finish sooner than the rules-alone cases in the same weeks, with its mistakes counted in their LT. It also stays if their LT is no worse and the plan set a second measure, such as staff hours, and its number before the pilot. | |
 | Roll-back rule (back to stage 1) | |
-| Read-out date: when 9 in 10 cases on each side have closed (plan it as the last intake day plus the LT that 9 in 10 baseline cases finished within) | |
+| Read-out date: when 9 in 10 cases on each side have closed (plan it as the last intake day plus the LT that 9 in 10 baseline cases finished within, plus any repeat window your measures count) | |
 | The price of an hour: work, cash, revenue, and capacity | |
 | Map owner, monthly check, and the changes that trigger a remap | |

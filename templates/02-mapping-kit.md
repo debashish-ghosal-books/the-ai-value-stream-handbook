@@ -2,7 +2,7 @@
 
 From *The AI Value Stream Handbook*, Appendix B.
 
-The symbols, the timestamp worksheet, and the walk-through questions on these pages appear in Chapter 2, which uses them on FQ's billing case.
+Chapter 2 uses the symbols, the worksheet, and six of these questions on FQ's billing case.
 
 ## Symbols for a Service Workflow Map
 
