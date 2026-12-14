@@ -13,6 +13,7 @@ The book's premise: map each business workflow as a value stream, find where the
 - Formats: Kindle e-book and paperback (6 x 9 in, 295 pages)
 - E-book ASIN: B0HVYR4M87
 - Paperback ISBN: 9798152103762
+- Paperback ASIN: B0HW1467MX ([amazon.com/dp/B0HW1467MX](https://www.amazon.com/dp/B0HW1467MX))
 - Published: December 2026
 - Amazon: [amazon.com/dp/B0HVYR4M87](https://www.amazon.com/dp/B0HVYR4M87)
 
