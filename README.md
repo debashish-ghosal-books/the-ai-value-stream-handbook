@@ -11,8 +11,10 @@ Companion repository for the book by Debashish Ghosal. This repository is for th
 The book's premise: map each business workflow as a value stream, find where the work waits, and use one template to decide where and how AI improves it. It is written for IT engineering leaders and process owners, who share the map as one document. It works through twelve cases, from a billing credit to a job application, then shows how to pilot a change and measure it across the whole workflow.
 
 - Formats: Kindle e-book and paperback (6 x 9 in, 295 pages)
+- E-book ASIN: B0HVYR4M87
 - Paperback ISBN: 9798152103762
 - Published: December 2026
+- Amazon: [amazon.com/dp/B0HVYR4M87](https://www.amazon.com/dp/B0HVYR4M87)
 
 <br clear="right">
 
