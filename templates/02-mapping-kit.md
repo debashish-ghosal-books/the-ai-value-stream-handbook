@@ -2,7 +2,7 @@
 
 From *The AI Value Stream Handbook*, Appendix B.
 
-Chapter 2 uses the symbols, the worksheet, and six of these questions on FQ's billing case.
+Chapter 2 tries the symbols and the worksheet on FQ's billing case, along with six of these questions.
 
 ## Symbols for a Service Workflow Map
 
@@ -37,9 +37,9 @@ FQ's maps in Chapters 2 and 3 use lanes, because the case passes between P., the
 
 ## The Timestamp Worksheet
 
-Pull a month of records for the group, join every contact or record about one problem into one case, and check about 20 joined cases by hand. Join two records when they share an account or a reference number and concern the same problem. Each record must also come within a set window of the one before, and FQ used 7 days.
+Pull a month of records for the group, join every contact or record about one problem into one case, and check about 20 joined cases manually. Join two records when they share an account or a reference number and actually concern the same problem. Each record must also come within a set time window of the one before. FQ used 7 days.
 
-A chat log might record the customer by email address and a case system by account number. Join the two through a record that stores both keys, such as the customer file, then match on that key and the time window. Count the records the join leaves out, and read a sample of them by hand before you trust the month's LT. Without that check, a case with a missing record shows a shorter LT than it had.
+A chat log might record the customer by email address and a case system by account number. Join the two through a record that stores both keys, such as the customer file, and then match each pair of records on that key and on the time window. Some won't join. Count those, and read a sample of them individually before you trust the month's LT, because without that check a case with a missing record typically shows a shorter LT.
 
 | Case | Event | System | Timestamp (calendar time) | Step it starts or ends | Notes |
 |---|---|---|---|---|---|
@@ -48,14 +48,14 @@ A chat log might record the customer by email address and a case system by accou
 | | | | | | |
 | | | | | | |
 
-Every row uses calendar time, which counts nights and weekends. Convert any business-hours figure before it goes on the map. Check that the LT of every step, added together, equals the time from the start event to the end event, because a gap means a step or a wait is missing. Beside each wait, note how much of it fell outside working hours. Those hours need cover or a system that works unattended, and the hours that pass while the team is at work need a rule, a better route, or less work arriving.
+Every row uses calendar time, which counts nights and weekends. Convert any business-hours figure, typically from a ticketing report, before it goes on the map. Check that the LT of every step, added together, equals the time from the start event to the end event, because a gap means a step or a wait is missing. Expect gaps. Beside each wait, note how much of it fell outside working hours. Those hours need someone on cover (an on-call rota, say) or a system that works unattended. But the wait inside working hours needs a rule or a better route, or less work arriving.
 
 ## Questions for the Walk-Through
 
-Walk one recent case near the median through every team it touched, with the people who did the work, at their screens. Ask each person the same questions, and time each step while they show you.
+Walk one recent case near the median through every team it touched, with the people who did the work, at their screens. Use the same questions with each person to make the answers line up step by step. And time each step while they show you.
 
 - What did you do with this case, and how long did it take?
-- What were you waiting for before you could start, and did a batch, a schedule, or an outside party set that wait? How did you learn that the work was ready?
+- What were you waiting for before you could start? Was the wait set by a batch, a schedule, or an outside party? How did you learn that the work was ready?
 - What arrived with the case, and what did you have to look up, correct, or ask for?
 - Out of 10 cases such as this one, what share can you use as they arrive?
 - Where does the case go next, and what do you send with it?
@@ -64,11 +64,11 @@ Walk one recent case near the median through every team it touched, with the peo
 - How often does a case such as this one come back, and why?
 - What does your system record when you start and finish, and what does it miss?
 
-Write each answer on the map where it belongs. The answers to the fourth question are the %C&A values of the step before each person, so write each one on that earlier step. Replace an answer with a count from the month of records where a system keeps one, because one walked case can't give a rate. The sixth question shows whose agreement each fix will need, and the last two show where rework starts and the timestamps to check by hand.
+Write each answer on the map. The answers to the fourth question are the %C&A values of the step before each person, so write each one on that earlier step. The person's own step gets its number from whoever comes next. Replace an answer with a count from a month's records where a system keeps one, because one walked case can't give a rate. The sixth question shows whose agreement each fix will need, and the last two show where rework starts and what timestamps to check by hand against the system's own records.
 
 ## Practice with the Laptop Request
 
-This practice map uses the laptop request from the primer, so you can check your answers with its table. The worksheet that follows lists the timestamps for one request, taken from the three systems it passed through. Put each event on a step and complete a data box for each step before you read the answers.
+This practice map uses the laptop request from the primer (the short example before Chapter 1), so you can check your answers with its table. Put each event on a step and complete a data box for each step. Then read the answers.
 
 | Case | Event | System | Timestamp (calendar time) | Step it starts or ends | Notes |
 |---|---|---|---|---|---|
@@ -80,7 +80,7 @@ This practice map uses the laptop request from the primer, so you can check your
 | 1 | Setup started | Service desk tool | Friday 08:10 | | IT technician |
 | 1 | Laptop handed over | Service desk tool | Friday 08:50 | | End event |
 
-A month of requests gives the counts for %C&A. The service desk sends back 1 request in 4 for a missing start date, and the supplier queries 1 order in 20. The technician finds 1 delivery in 50 damaged or incomplete. One new hire in 10 finds an account or an app missing on the first day.
+A month of requests gives the %C&A counts. The service desk sends back 1 request in 4 for a missing start date, and the supplier queries 1 order in 20. The technician finds 1 delivery in 50 damaged or incomplete. One new hire in 10 finds an account or an app missing on the first day.
 
 1. Which step does each event start or end, and what are each step's PT, wait, and LT? Check that together they come to the time from the first event to the last.
 2. What's the activity ratio?
